@@ -1,0 +1,5 @@
+"outcome","method","parameter","estimate","ci_low","ci_high","p_value"
+"Best Overall Response (BOR)","Cochran-Mantel-Haenszel","Odds Ratio (OR)",2.126,0.809,5.591,0.1109
+"Progression-Free Survival (PFS) Time","Log Rank","Hazard Ratio (HR)",0.675,0.47,0.969,0.0324
+"Overall Survival (OS) Time","Log Rank","Hazard Ratio (HR)",0.821,0.561,1.204,0.3121
+"Time to Response (TTR)","Log Rank","Hazard Ratio (HR)",0.754,0.262,2.17,0.5993

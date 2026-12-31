@@ -1,0 +1,14 @@
+"step","Cisplatin and Cetuximab","Cisplatin"
+"STARTED",115,58
+"Treated",114,57
+"COMPLETED",6,4
+"NOT COMPLETED",109,54
+"Discontinued: Progressive Disease",86,42
+"Discontinued: Adverse Event",6,2
+"Discontinued: Withdrawal by Subject",6,2
+"Discontinued: Death",4,3
+"Discontinued: Symptomatic Deterioration",2,3
+"Discontinued: Lost to Follow-up",1,0
+"Discontinued: Protocol Violation",0,1
+"Discontinued: Other",3,0
+"Discontinued: Randomized but not treated",1,1

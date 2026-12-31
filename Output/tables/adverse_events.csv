@@ -1,0 +1,346 @@
+"type","organ_system","term","group","n_affected","n_at_risk","pct"
+"Serious","Blood and lymphatic system disorders","Anaemia","Cisplatin and Cetuximab",3,114,2.6
+"Serious","Blood and lymphatic system disorders","Anaemia","Cisplatin",0,57,0
+"Serious","Blood and lymphatic system disorders","Anaemia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Blood and lymphatic system disorders","Leukopenia","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Blood and lymphatic system disorders","Leukopenia","Cisplatin",0,57,0
+"Serious","Blood and lymphatic system disorders","Leukopenia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Blood and lymphatic system disorders","Thrombocytopenia","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Blood and lymphatic system disorders","Thrombocytopenia","Cisplatin",0,57,0
+"Serious","Blood and lymphatic system disorders","Thrombocytopenia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Cardiac disorders","Tachycardia","Cisplatin and Cetuximab",0,114,0
+"Serious","Cardiac disorders","Tachycardia","Cisplatin",1,57,1.8
+"Serious","Cardiac disorders","Tachycardia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Abdominal Distention","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Gastrointestinal disorders","Abdominal Distention","Cisplatin",0,57,0
+"Serious","Gastrointestinal disorders","Abdominal Distention","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Abdomial Pain","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Gastrointestinal disorders","Abdomial Pain","Cisplatin",0,57,0
+"Serious","Gastrointestinal disorders","Abdomial Pain","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Diarrhoea","Cisplatin and Cetuximab",3,114,2.6
+"Serious","Gastrointestinal disorders","Diarrhoea","Cisplatin",0,57,0
+"Serious","Gastrointestinal disorders","Diarrhoea","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Intestinal Obstruction","Cisplatin and Cetuximab",0,114,0
+"Serious","Gastrointestinal disorders","Intestinal Obstruction","Cisplatin",1,57,1.8
+"Serious","Gastrointestinal disorders","Intestinal Obstruction","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Melaena","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Gastrointestinal disorders","Melaena","Cisplatin",0,57,0
+"Serious","Gastrointestinal disorders","Melaena","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Nausea","Cisplatin and Cetuximab",2,114,1.8
+"Serious","Gastrointestinal disorders","Nausea","Cisplatin",0,57,0
+"Serious","Gastrointestinal disorders","Nausea","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Gastrointestinal disorders","Vomiting","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Gastrointestinal disorders","Vomiting","Cisplatin",1,57,1.8
+"Serious","Gastrointestinal disorders","Vomiting","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","General disorders","Asthenia","Cisplatin and Cetuximab",2,114,1.8
+"Serious","General disorders","Asthenia","Cisplatin",0,57,0
+"Serious","General disorders","Asthenia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","General disorders","Fatigue","Cisplatin and Cetuximab",3,114,2.6
+"Serious","General disorders","Fatigue","Cisplatin",0,57,0
+"Serious","General disorders","Fatigue","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","General disorders","General Physical Health Deterioration","Cisplatin and Cetuximab",4,114,3.5
+"Serious","General disorders","General Physical Health Deterioration","Cisplatin",1,57,1.8
+"Serious","General disorders","General Physical Health Deterioration","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Serious","General disorders","Pyrexia","Cisplatin and Cetuximab",4,114,3.5
+"Serious","General disorders","Pyrexia","Cisplatin",2,57,3.5
+"Serious","General disorders","Pyrexia","Cisplatin Alone Switched to Cetuximab",1,31,3.2
+"Serious","Hepatobiliary disorders","Hepatic Function Abnormal","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Hepatobiliary disorders","Hepatic Function Abnormal","Cisplatin",0,57,0
+"Serious","Hepatobiliary disorders","Hepatic Function Abnormal","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Immune system disorders","Drug Hypersensitivity","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Immune system disorders","Drug Hypersensitivity","Cisplatin",0,57,0
+"Serious","Immune system disorders","Drug Hypersensitivity","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Catheter Site Infection","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Catheter Site Infection","Cisplatin",0,57,0
+"Serious","Infections and infestations","Catheter Site Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Cellulitis","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Cellulitis","Cisplatin",0,57,0
+"Serious","Infections and infestations","Cellulitis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Device Related Infection","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Device Related Infection","Cisplatin",0,57,0
+"Serious","Infections and infestations","Device Related Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Erysipelas","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Erysipelas","Cisplatin",0,57,0
+"Serious","Infections and infestations","Erysipelas","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Infection","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Infection","Cisplatin",0,57,0
+"Serious","Infections and infestations","Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Pneumonia","Cisplatin and Cetuximab",2,114,1.8
+"Serious","Infections and infestations","Pneumonia","Cisplatin",1,57,1.8
+"Serious","Infections and infestations","Pneumonia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Post Procedural Infection","Cisplatin and Cetuximab",0,114,0
+"Serious","Infections and infestations","Post Procedural Infection","Cisplatin",1,57,1.8
+"Serious","Infections and infestations","Post Procedural Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Septic Shock","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Septic Shock","Cisplatin",0,57,0
+"Serious","Infections and infestations","Septic Shock","Cisplatin Alone Switched to Cetuximab",1,31,3.2
+"Serious","Infections and infestations","Sinusitis","Cisplatin and Cetuximab",0,114,0
+"Serious","Infections and infestations","Sinusitis","Cisplatin",1,57,1.8
+"Serious","Infections and infestations","Sinusitis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Skin Infection","Cisplatin and Cetuximab",0,114,0
+"Serious","Infections and infestations","Skin Infection","Cisplatin",1,57,1.8
+"Serious","Infections and infestations","Skin Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Soft Tissue Infection","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Soft Tissue Infection","Cisplatin",0,57,0
+"Serious","Infections and infestations","Soft Tissue Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Streptococcal Infection","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Streptococcal Infection","Cisplatin",0,57,0
+"Serious","Infections and infestations","Streptococcal Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Infections and infestations","Urinary Tract Infection","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Infections and infestations","Urinary Tract Infection","Cisplatin",0,57,0
+"Serious","Infections and infestations","Urinary Tract Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Investigations","Oxygen Saturation Decreased","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Investigations","Oxygen Saturation Decreased","Cisplatin",0,57,0
+"Serious","Investigations","Oxygen Saturation Decreased","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Metabolism and nutrition disorders","Decreased Appetite","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Metabolism and nutrition disorders","Decreased Appetite","Cisplatin",0,57,0
+"Serious","Metabolism and nutrition disorders","Decreased Appetite","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Metabolism and nutrition disorders","Hypocalcaemia","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Metabolism and nutrition disorders","Hypocalcaemia","Cisplatin",0,57,0
+"Serious","Metabolism and nutrition disorders","Hypocalcaemia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Metabolism and nutrition disorders","Hypomagnesaemia","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Metabolism and nutrition disorders","Hypomagnesaemia","Cisplatin",0,57,0
+"Serious","Metabolism and nutrition disorders","Hypomagnesaemia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Metabolism and nutrition disorders","Hyponatraemia","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Metabolism and nutrition disorders","Hyponatraemia","Cisplatin",0,57,0
+"Serious","Metabolism and nutrition disorders","Hyponatraemia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Musculoskeletal and connective tissue disorders","Back Pain","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Musculoskeletal and connective tissue disorders","Back Pain","Cisplatin",0,57,0
+"Serious","Musculoskeletal and connective tissue disorders","Back Pain","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Musculoskeletal and connective tissue disorders","Osteolysis","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Musculoskeletal and connective tissue disorders","Osteolysis","Cisplatin",0,57,0
+"Serious","Musculoskeletal and connective tissue disorders","Osteolysis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Musculoskeletal and connective tissue disorders","Pathological Fracture","Cisplatin and Cetuximab",0,114,0
+"Serious","Musculoskeletal and connective tissue disorders","Pathological Fracture","Cisplatin",1,57,1.8
+"Serious","Musculoskeletal and connective tissue disorders","Pathological Fracture","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Metastases to Central Nervous System","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Metastases to Central Nervous System","Cisplatin",1,57,1.8
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Metastases to Central Nervous System","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Nervous system disorders","Cerebral Haemorrhage","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Nervous system disorders","Cerebral Haemorrhage","Cisplatin",0,57,0
+"Serious","Nervous system disorders","Cerebral Haemorrhage","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Nervous system disorders","Cerebrovascular Accident","Cisplatin and Cetuximab",0,114,0
+"Serious","Nervous system disorders","Cerebrovascular Accident","Cisplatin",1,57,1.8
+"Serious","Nervous system disorders","Cerebrovascular Accident","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Nervous system disorders","Coma Hepatic","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Nervous system disorders","Coma Hepatic","Cisplatin",0,57,0
+"Serious","Nervous system disorders","Coma Hepatic","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Nervous system disorders","Dizziness","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Nervous system disorders","Dizziness","Cisplatin",0,57,0
+"Serious","Nervous system disorders","Dizziness","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Nervous system disorders","Headache","Cisplatin and Cetuximab",2,114,1.8
+"Serious","Nervous system disorders","Headache","Cisplatin",0,57,0
+"Serious","Nervous system disorders","Headache","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Renal and urinary disorders","Renal Failure","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Renal and urinary disorders","Renal Failure","Cisplatin",0,57,0
+"Serious","Renal and urinary disorders","Renal Failure","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Reproductive system and breast disorders","Pelvic Pain","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Reproductive system and breast disorders","Pelvic Pain","Cisplatin",0,57,0
+"Serious","Reproductive system and breast disorders","Pelvic Pain","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Cough","Cisplatin and Cetuximab",2,114,1.8
+"Serious","Respiratory, thoracic and mediastinal disorders","Cough","Cisplatin",0,57,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Cough","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Dysphonia","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Respiratory, thoracic and mediastinal disorders","Dysphonia","Cisplatin",0,57,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Dysphonia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Dyspnoae","Cisplatin and Cetuximab",6,114,5.3
+"Serious","Respiratory, thoracic and mediastinal disorders","Dyspnoae","Cisplatin",1,57,1.8
+"Serious","Respiratory, thoracic and mediastinal disorders","Dyspnoae","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Pleural Effusion","Cisplatin and Cetuximab",2,114,1.8
+"Serious","Respiratory, thoracic and mediastinal disorders","Pleural Effusion","Cisplatin",1,57,1.8
+"Serious","Respiratory, thoracic and mediastinal disorders","Pleural Effusion","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Pneumothorax","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Respiratory, thoracic and mediastinal disorders","Pneumothorax","Cisplatin",0,57,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Pneumothorax","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Pulmonary Embolism","Cisplatin and Cetuximab",4,114,3.5
+"Serious","Respiratory, thoracic and mediastinal disorders","Pulmonary Embolism","Cisplatin",0,57,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Pulmonary Embolism","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Serious","Respiratory, thoracic and mediastinal disorders","Respiratory Failure","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Respiratory, thoracic and mediastinal disorders","Respiratory Failure","Cisplatin",0,57,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Respiratory Failure","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Vascular disorders","Arterial Thrombosis Limb","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Vascular disorders","Arterial Thrombosis Limb","Cisplatin",0,57,0
+"Serious","Vascular disorders","Arterial Thrombosis Limb","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Vascular disorders","Deep Vein Thrombosis","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Vascular disorders","Deep Vein Thrombosis","Cisplatin",0,57,0
+"Serious","Vascular disorders","Deep Vein Thrombosis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Vascular disorders","Hypertension","Cisplatin and Cetuximab",1,114,0.9
+"Serious","Vascular disorders","Hypertension","Cisplatin",0,57,0
+"Serious","Vascular disorders","Hypertension","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Vascular disorders","Thrombosis","Cisplatin and Cetuximab",0,114,0
+"Serious","Vascular disorders","Thrombosis","Cisplatin",1,57,1.8
+"Serious","Vascular disorders","Thrombosis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Serious","Injury, poisoning and procedural complications","Femur Fracture","Cisplatin and Cetuximab",0,114,0
+"Serious","Injury, poisoning and procedural complications","Femur Fracture","Cisplatin",0,57,0
+"Serious","Injury, poisoning and procedural complications","Femur Fracture","Cisplatin Alone Switched to Cetuximab",1,31,3.2
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Cancer Pain","Cisplatin and Cetuximab",0,114,0
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Cancer Pain","Cisplatin",0,57,0
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Cancer Pain","Cisplatin Alone Switched to Cetuximab",1,31,3.2
+"Other","Blood and lymphatic system disorders","Neutropenia","Cisplatin and Cetuximab",33,114,28.9
+"Other","Blood and lymphatic system disorders","Neutropenia","Cisplatin",10,57,17.5
+"Other","Blood and lymphatic system disorders","Neutropenia","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Blood and lymphatic system disorders","Anaemia","Cisplatin and Cetuximab",13,114,11.4
+"Other","Blood and lymphatic system disorders","Anaemia","Cisplatin",12,57,21.1
+"Other","Blood and lymphatic system disorders","Anaemia","Cisplatin Alone Switched to Cetuximab",4,31,12.9
+"Other","Blood and lymphatic system disorders","Thrombocytopenia","Cisplatin and Cetuximab",7,114,6.1
+"Other","Blood and lymphatic system disorders","Thrombocytopenia","Cisplatin",2,57,3.5
+"Other","Blood and lymphatic system disorders","Thrombocytopenia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Blood and lymphatic system disorders","Leukopenia","Cisplatin and Cetuximab",7,114,6.1
+"Other","Blood and lymphatic system disorders","Leukopenia","Cisplatin",1,57,1.8
+"Other","Blood and lymphatic system disorders","Leukopenia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Ear and labyrinth disorders","Tinnitus","Cisplatin and Cetuximab",8,114,7
+"Other","Ear and labyrinth disorders","Tinnitus","Cisplatin",10,57,17.5
+"Other","Ear and labyrinth disorders","Tinnitus","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Ear and labyrinth disorders","Ototoxicity","Cisplatin and Cetuximab",3,114,2.6
+"Other","Ear and labyrinth disorders","Ototoxicity","Cisplatin",3,57,5.3
+"Other","Ear and labyrinth disorders","Ototoxicity","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Ear and labyrinth disorders","Vertigo","Cisplatin and Cetuximab",1,114,0.9
+"Other","Ear and labyrinth disorders","Vertigo","Cisplatin",3,57,5.3
+"Other","Ear and labyrinth disorders","Vertigo","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Eye disorders","Conjunctivitis","Cisplatin and Cetuximab",9,114,7.9
+"Other","Eye disorders","Conjunctivitis","Cisplatin",0,57,0
+"Other","Eye disorders","Conjunctivitis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Gastrointestinal disorders","Nausea","Cisplatin and Cetuximab",73,114,64
+"Other","Gastrointestinal disorders","Nausea","Cisplatin",37,57,64.9
+"Other","Gastrointestinal disorders","Nausea","Cisplatin Alone Switched to Cetuximab",8,31,25.8
+"Other","Gastrointestinal disorders","Vomiting","Cisplatin and Cetuximab",43,114,37.7
+"Other","Gastrointestinal disorders","Vomiting","Cisplatin",37,57,64.9
+"Other","Gastrointestinal disorders","Vomiting","Cisplatin Alone Switched to Cetuximab",7,31,22.6
+"Other","Gastrointestinal disorders","Constipation","Cisplatin and Cetuximab",27,114,23.7
+"Other","Gastrointestinal disorders","Constipation","Cisplatin",16,57,28.1
+"Other","Gastrointestinal disorders","Constipation","Cisplatin Alone Switched to Cetuximab",5,31,16.1
+"Other","Gastrointestinal disorders","Diarrhoea","Cisplatin and Cetuximab",22,114,19.3
+"Other","Gastrointestinal disorders","Diarrhoea","Cisplatin",6,57,10.5
+"Other","Gastrointestinal disorders","Diarrhoea","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Gastrointestinal disorders","Stomatitis","Cisplatin and Cetuximab",16,114,14
+"Other","Gastrointestinal disorders","Stomatitis","Cisplatin",2,57,3.5
+"Other","Gastrointestinal disorders","Stomatitis","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Gastrointestinal disorders","Dyspepsia","Cisplatin and Cetuximab",13,114,11.4
+"Other","Gastrointestinal disorders","Dyspepsia","Cisplatin",5,57,8.8
+"Other","Gastrointestinal disorders","Dyspepsia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Gastrointestinal disorders","Abdominal Pain","Cisplatin and Cetuximab",10,114,8.8
+"Other","Gastrointestinal disorders","Abdominal Pain","Cisplatin",1,57,1.8
+"Other","Gastrointestinal disorders","Abdominal Pain","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Gastrointestinal disorders","Abdominal Pain Upper","Cisplatin and Cetuximab",9,114,7.9
+"Other","Gastrointestinal disorders","Abdominal Pain Upper","Cisplatin",6,57,10.5
+"Other","Gastrointestinal disorders","Abdominal Pain Upper","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","General disorders","Fatigue","Cisplatin and Cetuximab",56,114,49.1
+"Other","General disorders","Fatigue","Cisplatin",20,57,35.1
+"Other","General disorders","Fatigue","Cisplatin Alone Switched to Cetuximab",6,31,19.4
+"Other","General disorders","Asthenia","Cisplatin and Cetuximab",26,114,22.8
+"Other","General disorders","Asthenia","Cisplatin",14,57,24.6
+"Other","General disorders","Asthenia","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","General disorders","Pyrexia","Cisplatin and Cetuximab",11,114,9.6
+"Other","General disorders","Pyrexia","Cisplatin",7,57,12.3
+"Other","General disorders","Pyrexia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","General disorders","Oedema Peripheral","Cisplatin and Cetuximab",10,114,8.8
+"Other","General disorders","Oedema Peripheral","Cisplatin",3,57,5.3
+"Other","General disorders","Oedema Peripheral","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","General disorders","Pain","Cisplatin and Cetuximab",9,114,7.9
+"Other","General disorders","Pain","Cisplatin",1,57,1.8
+"Other","General disorders","Pain","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","General disorders","General Physical Health Deterioration","Cisplatin and Cetuximab",4,114,3.5
+"Other","General disorders","General Physical Health Deterioration","Cisplatin",4,57,7
+"Other","General disorders","General Physical Health Deterioration","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Immune system disorders","Drug Hypersensitivity","Cisplatin and Cetuximab",6,114,5.3
+"Other","Immune system disorders","Drug Hypersensitivity","Cisplatin",0,57,0
+"Other","Immune system disorders","Drug Hypersensitivity","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Infections and infestations","Nasopharyngitis","Cisplatin and Cetuximab",7,114,6.1
+"Other","Infections and infestations","Nasopharyngitis","Cisplatin",2,57,3.5
+"Other","Infections and infestations","Nasopharyngitis","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Infections and infestations","Nail Infection","Cisplatin and Cetuximab",6,114,5.3
+"Other","Infections and infestations","Nail Infection","Cisplatin",0,57,0
+"Other","Infections and infestations","Nail Infection","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Investigations","Haemoglobin Decreased","Cisplatin and Cetuximab",2,114,1.8
+"Other","Investigations","Haemoglobin Decreased","Cisplatin",3,57,5.3
+"Other","Investigations","Haemoglobin Decreased","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Metabolism and nutrition disorders","Decreased Appetite","Cisplatin and Cetuximab",40,114,35.1
+"Other","Metabolism and nutrition disorders","Decreased Appetite","Cisplatin",8,57,14
+"Other","Metabolism and nutrition disorders","Decreased Appetite","Cisplatin Alone Switched to Cetuximab",4,31,12.9
+"Other","Metabolism and nutrition disorders","Hypomagnesaemia","Cisplatin and Cetuximab",23,114,20.2
+"Other","Metabolism and nutrition disorders","Hypomagnesaemia","Cisplatin",4,57,7
+"Other","Metabolism and nutrition disorders","Hypomagnesaemia","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Metabolism and nutrition disorders","Hypokalaemia","Cisplatin and Cetuximab",15,114,13.2
+"Other","Metabolism and nutrition disorders","Hypokalaemia","Cisplatin",1,57,1.8
+"Other","Metabolism and nutrition disorders","Hypokalaemia","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Metabolism and nutrition disorders","Hypocalcaemia","Cisplatin and Cetuximab",6,114,5.3
+"Other","Metabolism and nutrition disorders","Hypocalcaemia","Cisplatin",0,57,0
+"Other","Metabolism and nutrition disorders","Hypocalcaemia","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Musculoskeletal and connective tissue disorders","Pain in Extremity","Cisplatin and Cetuximab",13,114,11.4
+"Other","Musculoskeletal and connective tissue disorders","Pain in Extremity","Cisplatin",3,57,5.3
+"Other","Musculoskeletal and connective tissue disorders","Pain in Extremity","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Musculoskeletal and connective tissue disorders","Back Pain","Cisplatin and Cetuximab",8,114,7
+"Other","Musculoskeletal and connective tissue disorders","Back Pain","Cisplatin",6,57,10.5
+"Other","Musculoskeletal and connective tissue disorders","Back Pain","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Musculoskeletal and connective tissue disorders","Bone Pain","Cisplatin and Cetuximab",8,114,7
+"Other","Musculoskeletal and connective tissue disorders","Bone Pain","Cisplatin",3,57,5.3
+"Other","Musculoskeletal and connective tissue disorders","Bone Pain","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Musculoskeletal and connective tissue disorders","Musculoskeletal Pain","Cisplatin and Cetuximab",2,114,1.8
+"Other","Musculoskeletal and connective tissue disorders","Musculoskeletal Pain","Cisplatin",4,57,7
+"Other","Musculoskeletal and connective tissue disorders","Musculoskeletal Pain","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Nervous system disorders","Dysgeusia","Cisplatin and Cetuximab",19,114,16.7
+"Other","Nervous system disorders","Dysgeusia","Cisplatin",4,57,7
+"Other","Nervous system disorders","Dysgeusia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Nervous system disorders","Peripheral Sensory Neuropathy","Cisplatin and Cetuximab",13,114,11.4
+"Other","Nervous system disorders","Peripheral Sensory Neuropathy","Cisplatin",2,57,3.5
+"Other","Nervous system disorders","Peripheral Sensory Neuropathy","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Nervous system disorders","Neuropathy Peripheral","Cisplatin and Cetuximab",12,114,10.5
+"Other","Nervous system disorders","Neuropathy Peripheral","Cisplatin",4,57,7
+"Other","Nervous system disorders","Neuropathy Peripheral","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Nervous system disorders","Headache","Cisplatin and Cetuximab",11,114,9.6
+"Other","Nervous system disorders","Headache","Cisplatin",7,57,12.3
+"Other","Nervous system disorders","Headache","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Nervous system disorders","Paraesthesia","Cisplatin and Cetuximab",4,114,3.5
+"Other","Nervous system disorders","Paraesthesia","Cisplatin",3,57,5.3
+"Other","Nervous system disorders","Paraesthesia","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Psychiatric disorders","Depression","Cisplatin and Cetuximab",7,114,6.1
+"Other","Psychiatric disorders","Depression","Cisplatin",2,57,3.5
+"Other","Psychiatric disorders","Depression","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Psychiatric disorders","Insomnia","Cisplatin and Cetuximab",5,114,4.4
+"Other","Psychiatric disorders","Insomnia","Cisplatin",4,57,7
+"Other","Psychiatric disorders","Insomnia","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Psychiatric disorders","Anxiety","Cisplatin and Cetuximab",5,114,4.4
+"Other","Psychiatric disorders","Anxiety","Cisplatin",3,57,5.3
+"Other","Psychiatric disorders","Anxiety","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Reproductive system and breast disorders","Breast Pain","Cisplatin and Cetuximab",6,114,5.3
+"Other","Reproductive system and breast disorders","Breast Pain","Cisplatin",0,57,0
+"Other","Reproductive system and breast disorders","Breast Pain","Cisplatin Alone Switched to Cetuximab",0,31,0
+"Other","Respiratory, thoracic and mediastinal disorders","Dyspnoea","Cisplatin and Cetuximab",23,114,20.2
+"Other","Respiratory, thoracic and mediastinal disorders","Dyspnoea","Cisplatin",8,57,14
+"Other","Respiratory, thoracic and mediastinal disorders","Dyspnoea","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Respiratory, thoracic and mediastinal disorders","Cough","Cisplatin and Cetuximab",16,114,14
+"Other","Respiratory, thoracic and mediastinal disorders","Cough","Cisplatin",7,57,12.3
+"Other","Respiratory, thoracic and mediastinal disorders","Cough","Cisplatin Alone Switched to Cetuximab",4,31,12.9
+"Other","Skin and subcutaneous tissue disorders","Rash","Cisplatin and Cetuximab",56,114,49.1
+"Other","Skin and subcutaneous tissue disorders","Rash","Cisplatin",1,57,1.8
+"Other","Skin and subcutaneous tissue disorders","Rash","Cisplatin Alone Switched to Cetuximab",5,31,16.1
+"Other","Skin and subcutaneous tissue disorders","Dry Skin","Cisplatin and Cetuximab",29,114,25.4
+"Other","Skin and subcutaneous tissue disorders","Dry Skin","Cisplatin",1,57,1.8
+"Other","Skin and subcutaneous tissue disorders","Dry Skin","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Skin and subcutaneous tissue disorders","Dermatitis Acneiform","Cisplatin and Cetuximab",23,114,20.2
+"Other","Skin and subcutaneous tissue disorders","Dermatitis Acneiform","Cisplatin",0,57,0
+"Other","Skin and subcutaneous tissue disorders","Dermatitis Acneiform","Cisplatin Alone Switched to Cetuximab",9,31,29
+"Other","Skin and subcutaneous tissue disorders","Alopecia","Cisplatin and Cetuximab",15,114,13.2
+"Other","Skin and subcutaneous tissue disorders","Alopecia","Cisplatin",3,57,5.3
+"Other","Skin and subcutaneous tissue disorders","Alopecia","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Skin and subcutaneous tissue disorders","Acne","Cisplatin and Cetuximab",15,114,13.2
+"Other","Skin and subcutaneous tissue disorders","Acne","Cisplatin",0,57,0
+"Other","Skin and subcutaneous tissue disorders","Acne","Cisplatin Alone Switched to Cetuximab",4,31,12.9
+"Other","Skin and subcutaneous tissue disorders","Pruritus","Cisplatin and Cetuximab",10,114,8.8
+"Other","Skin and subcutaneous tissue disorders","Pruritus","Cisplatin",2,57,3.5
+"Other","Skin and subcutaneous tissue disorders","Pruritus","Cisplatin Alone Switched to Cetuximab",3,31,9.7
+"Other","Skin and subcutaneous tissue disorders","Nail Disorder","Cisplatin and Cetuximab",6,114,5.3
+"Other","Skin and subcutaneous tissue disorders","Nail Disorder","Cisplatin",0,57,0
+"Other","Skin and subcutaneous tissue disorders","Nail Disorder","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Vascular disorders","Hypertension","Cisplatin and Cetuximab",10,114,8.8
+"Other","Vascular disorders","Hypertension","Cisplatin",2,57,3.5
+"Other","Vascular disorders","Hypertension","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","General disorders","Mucosal Inflammation","Cisplatin and Cetuximab",0,114,0
+"Other","General disorders","Mucosal Inflammation","Cisplatin",0,57,0
+"Other","General disorders","Mucosal Inflammation","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Infections and infestations","Folliculitis","Cisplatin and Cetuximab",0,114,0
+"Other","Infections and infestations","Folliculitis","Cisplatin",0,57,0
+"Other","Infections and infestations","Folliculitis","Cisplatin Alone Switched to Cetuximab",2,31,6.5
+"Other","Investigations","Weight Decreased","Cisplatin and Cetuximab",0,114,0
+"Other","Investigations","Weight Decreased","Cisplatin",0,57,0
+"Other","Investigations","Weight Decreased","Cisplatin Alone Switched to Cetuximab",2,31,6.5
