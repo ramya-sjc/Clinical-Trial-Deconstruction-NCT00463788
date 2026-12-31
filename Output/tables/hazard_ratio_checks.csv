@@ -1,0 +1,4 @@
+"outcome","HR","ci_low","ci_high","p_registry","p_recomputed"
+"Progression-Free Survival (PFS) Time",0.675,0.47,0.969,0.0324,0.0332
+"Overall Survival (OS) Time",0.821,0.561,1.204,0.3121,0.3113
+"Time to Response (TTR)",0.754,0.262,2.17,0.5993,0.6006
