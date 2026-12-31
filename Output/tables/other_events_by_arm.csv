@@ -1,0 +1,57 @@
+"type","organ_system","term","n_combo","n_cis","n_switch","pct_combo","pct_cis","diff_pp"
+"Other","Skin and subcutaneous tissue disorders","Rash",56,1,5,49.1,1.8,47.3
+"Other","Gastrointestinal disorders","Vomiting",43,37,7,37.7,64.9,-27.2
+"Other","Skin and subcutaneous tissue disorders","Dry Skin",29,1,2,25.4,1.8,23.6
+"Other","Metabolism and nutrition disorders","Decreased Appetite",40,8,4,35.1,14,21.1
+"Other","Skin and subcutaneous tissue disorders","Dermatitis Acneiform",23,0,9,20.2,0,20.2
+"Other","General disorders","Fatigue",56,20,6,49.1,35.1,14
+"Other","Metabolism and nutrition disorders","Hypomagnesaemia",23,4,3,20.2,7,13.2
+"Other","Skin and subcutaneous tissue disorders","Acne",15,0,4,13.2,0,13.2
+"Other","Blood and lymphatic system disorders","Neutropenia",33,10,3,28.9,17.5,11.4
+"Other","Metabolism and nutrition disorders","Hypokalaemia",15,1,3,13.2,1.8,11.4
+"Other","Ear and labyrinth disorders","Tinnitus",8,10,0,7,17.5,-10.5
+"Other","Gastrointestinal disorders","Stomatitis",16,2,2,14,3.5,10.5
+"Other","Blood and lymphatic system disorders","Anaemia",13,12,4,11.4,21.1,-9.7
+"Other","Nervous system disorders","Dysgeusia",19,4,0,16.7,7,9.7
+"Other","Gastrointestinal disorders","Diarrhoea",22,6,3,19.3,10.5,8.8
+"Other","Eye disorders","Conjunctivitis",9,0,0,7.9,0,7.9
+"Other","Nervous system disorders","Peripheral Sensory Neuropathy",13,2,0,11.4,3.5,7.9
+"Other","Skin and subcutaneous tissue disorders","Alopecia",15,3,2,13.2,5.3,7.9
+"Other","Gastrointestinal disorders","Abdominal Pain",10,1,2,8.8,1.8,7
+"Other","Respiratory, thoracic and mediastinal disorders","Dyspnoea",23,8,3,20.2,14,6.2
+"Other","General disorders","Pain",9,1,2,7.9,1.8,6.1
+"Other","Musculoskeletal and connective tissue disorders","Pain in Extremity",13,3,2,11.4,5.3,6.1
+"Other","Immune system disorders","Drug Hypersensitivity",6,0,0,5.3,0,5.3
+"Other","Infections and infestations","Nail Infection",6,0,0,5.3,0,5.3
+"Other","Metabolism and nutrition disorders","Hypocalcaemia",6,0,2,5.3,0,5.3
+"Other","Reproductive system and breast disorders","Breast Pain",6,0,0,5.3,0,5.3
+"Other","Skin and subcutaneous tissue disorders","Pruritus",10,2,3,8.8,3.5,5.3
+"Other","Skin and subcutaneous tissue disorders","Nail Disorder",6,0,2,5.3,0,5.3
+"Other","Vascular disorders","Hypertension",10,2,2,8.8,3.5,5.3
+"Other","Musculoskeletal and connective tissue disorders","Musculoskeletal Pain",2,4,0,1.8,7,-5.2
+"Other","Ear and labyrinth disorders","Vertigo",1,3,0,0.9,5.3,-4.4
+"Other","Gastrointestinal disorders","Constipation",27,16,5,23.7,28.1,-4.4
+"Other","Blood and lymphatic system disorders","Leukopenia",7,1,0,6.1,1.8,4.3
+"Other","General disorders","Oedema Peripheral",10,3,0,8.8,5.3,3.5
+"Other","General disorders","General Physical Health Deterioration",4,4,0,3.5,7,-3.5
+"Other","Investigations","Haemoglobin Decreased",2,3,0,1.8,5.3,-3.5
+"Other","Musculoskeletal and connective tissue disorders","Back Pain",8,6,3,7,10.5,-3.5
+"Other","Nervous system disorders","Neuropathy Peripheral",12,4,0,10.5,7,3.5
+"Other","Ear and labyrinth disorders","Ototoxicity",3,3,0,2.6,5.3,-2.7
+"Other","General disorders","Pyrexia",11,7,0,9.6,12.3,-2.7
+"Other","Nervous system disorders","Headache",11,7,2,9.6,12.3,-2.7
+"Other","Blood and lymphatic system disorders","Thrombocytopenia",7,2,0,6.1,3.5,2.6
+"Other","Gastrointestinal disorders","Dyspepsia",13,5,0,11.4,8.8,2.6
+"Other","Gastrointestinal disorders","Abdominal Pain Upper",9,6,0,7.9,10.5,-2.6
+"Other","Infections and infestations","Nasopharyngitis",7,2,0,6.1,3.5,2.6
+"Other","Psychiatric disorders","Depression",7,2,0,6.1,3.5,2.6
+"Other","Psychiatric disorders","Insomnia",5,4,2,4.4,7,-2.6
+"Other","General disorders","Asthenia",26,14,3,22.8,24.6,-1.8
+"Other","Nervous system disorders","Paraesthesia",4,3,0,3.5,5.3,-1.8
+"Other","Musculoskeletal and connective tissue disorders","Bone Pain",8,3,0,7,5.3,1.7
+"Other","Respiratory, thoracic and mediastinal disorders","Cough",16,7,4,14,12.3,1.7
+"Other","Gastrointestinal disorders","Nausea",73,37,8,64,64.9,-0.9
+"Other","Psychiatric disorders","Anxiety",5,3,0,4.4,5.3,-0.9
+"Other","General disorders","Mucosal Inflammation",0,0,2,0,0,0
+"Other","Infections and infestations","Folliculitis",0,0,2,0,0,0
+"Other","Investigations","Weight Decreased",0,0,2,0,0,0

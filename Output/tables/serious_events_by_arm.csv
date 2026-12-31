@@ -1,0 +1,60 @@
+"type","organ_system","term","n_combo","n_cis","n_switch","pct_combo","pct_cis","diff_pp"
+"Serious","Respiratory, thoracic and mediastinal disorders","Dyspnoae",6,1,0,5.3,1.8,3.5
+"Serious","General disorders","Pyrexia",4,2,1,3.5,3.5,0
+"Serious","General disorders","General Physical Health Deterioration",4,1,2,3.5,1.8,1.7
+"Serious","Respiratory, thoracic and mediastinal disorders","Pulmonary Embolism",4,0,2,3.5,0,3.5
+"Serious","Blood and lymphatic system disorders","Anaemia",3,0,0,2.6,0,2.6
+"Serious","Gastrointestinal disorders","Diarrhoea",3,0,0,2.6,0,2.6
+"Serious","General disorders","Fatigue",3,0,0,2.6,0,2.6
+"Serious","Infections and infestations","Pneumonia",2,1,0,1.8,1.8,0
+"Serious","Respiratory, thoracic and mediastinal disorders","Pleural Effusion",2,1,0,1.8,1.8,0
+"Serious","Gastrointestinal disorders","Nausea",2,0,0,1.8,0,1.8
+"Serious","General disorders","Asthenia",2,0,0,1.8,0,1.8
+"Serious","Nervous system disorders","Headache",2,0,0,1.8,0,1.8
+"Serious","Respiratory, thoracic and mediastinal disorders","Cough",2,0,0,1.8,0,1.8
+"Serious","Gastrointestinal disorders","Vomiting",1,1,0,0.9,1.8,-0.9
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Metastases to Central Nervous System",1,1,0,0.9,1.8,-0.9
+"Serious","Blood and lymphatic system disorders","Leukopenia",1,0,0,0.9,0,0.9
+"Serious","Blood and lymphatic system disorders","Thrombocytopenia",1,0,0,0.9,0,0.9
+"Serious","Gastrointestinal disorders","Abdominal Distention",1,0,0,0.9,0,0.9
+"Serious","Gastrointestinal disorders","Abdomial Pain",1,0,0,0.9,0,0.9
+"Serious","Gastrointestinal disorders","Melaena",1,0,0,0.9,0,0.9
+"Serious","Hepatobiliary disorders","Hepatic Function Abnormal",1,0,0,0.9,0,0.9
+"Serious","Immune system disorders","Drug Hypersensitivity",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Catheter Site Infection",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Cellulitis",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Device Related Infection",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Erysipelas",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Infection",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Septic Shock",1,0,1,0.9,0,0.9
+"Serious","Infections and infestations","Soft Tissue Infection",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Streptococcal Infection",1,0,0,0.9,0,0.9
+"Serious","Infections and infestations","Urinary Tract Infection",1,0,0,0.9,0,0.9
+"Serious","Investigations","Oxygen Saturation Decreased",1,0,0,0.9,0,0.9
+"Serious","Metabolism and nutrition disorders","Decreased Appetite",1,0,0,0.9,0,0.9
+"Serious","Metabolism and nutrition disorders","Hypocalcaemia",1,0,0,0.9,0,0.9
+"Serious","Metabolism and nutrition disorders","Hypomagnesaemia",1,0,0,0.9,0,0.9
+"Serious","Metabolism and nutrition disorders","Hyponatraemia",1,0,0,0.9,0,0.9
+"Serious","Musculoskeletal and connective tissue disorders","Back Pain",1,0,0,0.9,0,0.9
+"Serious","Musculoskeletal and connective tissue disorders","Osteolysis",1,0,0,0.9,0,0.9
+"Serious","Nervous system disorders","Cerebral Haemorrhage",1,0,0,0.9,0,0.9
+"Serious","Nervous system disorders","Coma Hepatic",1,0,0,0.9,0,0.9
+"Serious","Nervous system disorders","Dizziness",1,0,0,0.9,0,0.9
+"Serious","Renal and urinary disorders","Renal Failure",1,0,0,0.9,0,0.9
+"Serious","Reproductive system and breast disorders","Pelvic Pain",1,0,0,0.9,0,0.9
+"Serious","Respiratory, thoracic and mediastinal disorders","Dysphonia",1,0,0,0.9,0,0.9
+"Serious","Respiratory, thoracic and mediastinal disorders","Pneumothorax",1,0,0,0.9,0,0.9
+"Serious","Respiratory, thoracic and mediastinal disorders","Respiratory Failure",1,0,0,0.9,0,0.9
+"Serious","Vascular disorders","Arterial Thrombosis Limb",1,0,0,0.9,0,0.9
+"Serious","Vascular disorders","Deep Vein Thrombosis",1,0,0,0.9,0,0.9
+"Serious","Vascular disorders","Hypertension",1,0,0,0.9,0,0.9
+"Serious","Cardiac disorders","Tachycardia",0,1,0,0,1.8,-1.8
+"Serious","Gastrointestinal disorders","Intestinal Obstruction",0,1,0,0,1.8,-1.8
+"Serious","Infections and infestations","Post Procedural Infection",0,1,0,0,1.8,-1.8
+"Serious","Infections and infestations","Sinusitis",0,1,0,0,1.8,-1.8
+"Serious","Infections and infestations","Skin Infection",0,1,0,0,1.8,-1.8
+"Serious","Musculoskeletal and connective tissue disorders","Pathological Fracture",0,1,0,0,1.8,-1.8
+"Serious","Nervous system disorders","Cerebrovascular Accident",0,1,0,0,1.8,-1.8
+"Serious","Vascular disorders","Thrombosis",0,1,0,0,1.8,-1.8
+"Serious","Injury, poisoning and procedural complications","Femur Fracture",0,0,1,0,0,0
+"Serious","Neoplasms benign, malignant and unspecified (incl cysts and polyps)","Cancer Pain",0,0,1,0,0,0
